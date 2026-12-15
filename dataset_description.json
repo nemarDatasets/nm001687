@@ -1,0 +1,37 @@
+{
+  "Name": "A dataset for the investigation of upper limb torque prediction from EMG signals",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-SA-4.0",
+  "Authors": [
+    "Quesada, Lucas",
+    "Verdel, Dorian",
+    "Bruneau, Olivier",
+    "Berret, Bastien",
+    "Amorim, Michel-Ange",
+    "Vignais, Nicolas"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.11209324",
+      "URL": "https://zenodo.org/records/11209324",
+      "Version": "zenodo record 11209324 (published 2024-05-17)"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1101/2024.01.11.575155"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "mne-bids",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    },
+    {
+      "Name": "custom CSV-to-BDF conversion (stdlib+numpy 24-bit BDF writer, read back and compared)"
+    }
+  ],
+  "EthicsApprovals": [
+    "The experimental protocol was approved by the ethics committee of Université Paris-Saclay (CER-PS-2021-048/A1)."
+  ],
+  "Version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+DELTAnt	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+DELTMed	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+DELTPost	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+PECT	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+LATI	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+TRILong	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+TRILat	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+TRIMed	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+BICLong	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+BICShort	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+BRA	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+BRD	EMG	n/a	n/a	n/a	ElectroMyoGram	2000.0	good	n/a

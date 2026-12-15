@@ -1,0 +1,24 @@
+{
+  "participant_id": {
+    "Description": "Subject label taken from the upstream folder name (S01-S17)"
+  },
+  "age": {
+    "Description": "Age at recording, from the per-subject upstream metadata file",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex from the per-subject upstream metadata file",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "weight": {
+    "Description": "Body weight from the per-subject upstream metadata file",
+    "Units": "kg"
+  },
+  "height": {
+    "Description": "Body height from the per-subject upstream metadata file",
+    "Units": "cm"
+  }
+}

@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A dataset for the investigation of upper limb torque prediction from EMG signals",
+  "description": "Raw 2 kHz surface EMG recordings from 12 upper-limb muscles of 17 participants performing single-joint (elbow) and multi-joint (elbow and shoulder) flexion/extension tracking tasks, plus maximal voluntary contraction trials. The data were collected to investigate the prediction of upper limb joint torque from EMG signals. This BIDS-EMG conversion covers the raw EMG subset of the upstream Zenodo record.",
+  "methods_description": "Twelve-channel surface EMG was recorded at 2000 Hz from the anterior, median and posterior deltoid, pectoralis major, latissimus dorsi, the three triceps heads, the two biceps heads, brachioradialis and brachialis. Each participant completed 10 single-joint and 10 multi-joint trials, plus elbow and shoulder maximal voluntary contraction recordings. The CSV recordings were converted to 24-bit BDF files.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Quesada, Lucas": {
       "orcid": "0000-0002-9431-8153",
@@ -83,6 +88,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "torque prediction"
+    },
+    {
+      "term": "upper limb"
+    },
+    {
+      "term": "exoskeleton"
+    },
+    {
+      "term": "maximal voluntary contraction"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.11209324",
@@ -105,47 +132,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A dataset for the investigation of upper limb torque prediction from EMG signals",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "706 MB (375 files)"
   ],
   "formats": [
     ".bdf",
     ".json",
-    ".tsv"
+    ".md",
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset provides BIDS-EMG formatted raw surface electromyography recordings (2 kHz, 12 upper-limb muscles) from 17 participants performing single-joint and multi-joint elbow and shoulder flexion/extension tasks, along with maximal voluntary contraction trials. It supports research on predicting upper limb joint torque from EMG signals, for example for exoskeleton assistance. It is a converted subset of an upstream Zenodo record, and the processed signals and kinematic/dynamic files are not included.",
-  "methods_description": "Twelve upper-limb muscles (deltoid, pectoralis major, latissimus dorsi, triceps, biceps, brachioradialis, brachialis) were recorded with surface EMG at 2000 Hz during single-joint (elbow) and multi-joint (elbow and shoulder) tracking trials, plus maximal voluntary contractions for the elbow and shoulder. The original CSV recordings were converted to 24-bit BDF files with a BIDS-EMG structure.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "Upper Extremity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D034941"
-    },
-    {
-      "term": "torque prediction"
-    },
-    {
-      "term": "exoskeleton"
-    },
-    {
-      "term": "maximal voluntary contraction"
-    }
-  ],
-  "source_hash": "3f80c42177fc5eaf815c6df3536514ef77e120ea5c99ba3d8504a13800d09e07"
+  "source_hash": "b1bb9d2c0cc51574ebd690d7798c0a74b7f6b3417e481b99ddc5e1636baf9a52"
 }

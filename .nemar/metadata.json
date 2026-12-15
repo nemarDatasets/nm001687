@@ -1,0 +1,151 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Quesada, Lucas": {
+      "orcid": "0000-0002-9431-8153",
+      "affiliations": [
+        {
+          "name": "Université Paris-Saclay",
+          "identifier": "https://ror.org/03xjwb503",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Complexité, Innovation et Activités Motrices et Sportives",
+          "identifier": "https://ror.org/00k3ph542",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Verdel, Dorian": {
+      "orcid": "0000-0001-7307-1086",
+      "affiliations": [
+        {
+          "name": "Imperial College London",
+          "identifier": "https://ror.org/041kmwe10",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Bruneau, Olivier": {
+      "orcid": "0000-0002-3485-2186",
+      "affiliations": [
+        {
+          "name": "Laboratoire Universitaire de Recherche en Production Automatisée",
+          "identifier": "https://ror.org/05wjc8a85",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Berret, Bastien": {
+      "orcid": "0000-0002-0779-7724",
+      "affiliations": [
+        {
+          "name": "Université Paris-Saclay",
+          "identifier": "https://ror.org/03xjwb503",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Complexité, Innovation et Activités Motrices et Sportives",
+          "identifier": "https://ror.org/00k3ph542",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Amorim, Michel-Ange": {
+      "orcid": "0000-0002-8455-1437",
+      "affiliations": [
+        {
+          "name": "Université Paris-Saclay",
+          "identifier": "https://ror.org/03xjwb503",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Complexité, Innovation et Activités Motrices et Sportives",
+          "identifier": "https://ror.org/00k3ph542",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Vignais, Nicolas": {
+      "orcid": "0000-0002-7267-0236",
+      "affiliations": [
+        {
+          "name": "Université Rennes 2",
+          "identifier": "https://ror.org/01m84wm78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Laboratoire Mouvement Sport Santé",
+          "identifier": "https://ror.org/05b3p7p58",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.11209324",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2024.01.11.575155",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001687",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001687",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A dataset for the investigation of upper limb torque prediction from EMG signals",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "706 MB (375 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv"
+  ],
+  "description": "This dataset provides BIDS-EMG formatted raw surface electromyography recordings (2 kHz, 12 upper-limb muscles) from 17 participants performing single-joint and multi-joint elbow and shoulder flexion/extension tasks, along with maximal voluntary contraction trials. It supports research on predicting upper limb joint torque from EMG signals, for example for exoskeleton assistance. It is a converted subset of an upstream Zenodo record, and the processed signals and kinematic/dynamic files are not included.",
+  "methods_description": "Twelve upper-limb muscles (deltoid, pectoralis major, latissimus dorsi, triceps, biceps, brachioradialis, brachialis) were recorded with surface EMG at 2000 Hz during single-joint (elbow) and multi-joint (elbow and shoulder) tracking trials, plus maximal voluntary contractions for the elbow and shoulder. The original CSV recordings were converted to 24-bit BDF files with a BIDS-EMG structure.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Upper Extremity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D034941"
+    },
+    {
+      "term": "torque prediction"
+    },
+    {
+      "term": "exoskeleton"
+    },
+    {
+      "term": "maximal voluntary contraction"
+    }
+  ],
+  "source_hash": "3f80c42177fc5eaf815c6df3536514ef77e120ea5c99ba3d8504a13800d09e07"
+}

@@ -13,7 +13,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.11209324",
+      "DOI": "10.5281/zenodo.11209324",
       "URL": "https://zenodo.org/records/11209324",
       "Version": "zenodo record 11209324 (published 2024-05-17)"
     }
@@ -31,7 +31,7 @@
     }
   ],
   "EthicsApprovals": [
-    "The experimental protocol was approved by the ethics committee of Université Paris-Saclay (CER-PS-2021-048/A1)."
+    "The experimental protocol was approved by the ethics committee of Universit\u00e9 Paris-Saclay (CER-PS-2021-048/A1)."
   ],
   "Version": "1.0.0",
   "DatasetDOI": "10.82901/nemar.nm001687"

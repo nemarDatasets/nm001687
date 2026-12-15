@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A dataset for the investigation of upper limb torque prediction from EMG signals",
-  "description": "Raw 2 kHz surface EMG recordings from 12 upper-limb muscles of 17 participants performing single-joint (elbow) and multi-joint (elbow and shoulder) flexion/extension tracking tasks, plus maximal voluntary contraction trials. The data were collected to investigate the prediction of upper limb joint torque from EMG signals. This BIDS-EMG conversion covers the raw EMG subset of the upstream Zenodo record.",
-  "methods_description": "Twelve-channel surface EMG was recorded at 2000 Hz from the anterior, median and posterior deltoid, pectoralis major, latissimus dorsi, the three triceps heads, the two biceps heads, brachioradialis and brachialis. Each participant completed 10 single-joint and 10 multi-joint trials, plus elbow and shoulder maximal voluntary contraction recordings. The CSV recordings were converted to 24-bit BDF files.",
+  "description": "Raw 2 kHz surface electromyography recordings from 12 upper-limb muscles of 17 participants, converted to BIDS-EMG from a Zenodo record. The recordings cover single-joint (elbow) and multi-joint (elbow and shoulder) flexion/extension tracking trials and maximal voluntary contraction measurements. The dataset supports research on predicting upper-limb joint torque from EMG signals.",
+  "methods_description": "Surface EMG was recorded at 2000 Hz from 12 upper-limb muscles (deltoid, pectoralis major, latissimus dorsi, triceps, biceps, brachioradialis, brachialis) during 10 single-joint and 10 multi-joint trials per participant, plus two maximal voluntary contraction recordings per participant. The original CSV signals were written unscaled to 24-bit BDF files.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -98,16 +98,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "torque prediction"
-    },
-    {
       "term": "upper limb"
     },
     {
-      "term": "exoskeleton"
+      "term": "torque prediction"
     },
     {
       "term": "maximal voluntary contraction"
+    },
+    {
+      "term": "exoskeleton"
     }
   ],
   "related_identifiers": [
@@ -147,5 +147,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b1bb9d2c0cc51574ebd690d7798c0a74b7f6b3417e481b99ddc5e1636baf9a52"
+  "source_hash": "ad92959e870228129e007d57c6d919987a4e26b95580b70bbb2302662ceb10e0"
 }

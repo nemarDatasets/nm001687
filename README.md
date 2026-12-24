@@ -16,7 +16,7 @@ Upstream holds 17 participant folders (S01-S17) with 1,734 CSV files, 17 subject
 - `sub-S01` ... `sub-S17`: the upstream folder names; 17 participants, as stated upstream. One label per participant.
 - `task-singlejoint` (upstream folder SJ, elbow flexion/extension tracking), `task-multijoint` (upstream folder MJ, elbow and shoulder flexion/extension), `task-mvc` (upstream folder MVC; `acq-elbow` = emgMVCElbow.csv, `acq-shoulder` = emgMVCShoulder.csv).
 - `run-1` ... `run-10` = upstream trial folders T0 ... T9 (run = trial index + 1).
-- Each recording is a 12-channel BDF in `sub-*/emg/`: DELTAnt, DELTMed, DELTPost, PECT, LATI, TRILong, TRILat, TRIMed, BICLong, BICShort, BRA, BRD (anterior, median and posterior deltoid, pectoralis major, latissimus dorsi, long/lateral/median triceps, long and short biceps, brachioradialis, brachialis), in the order of the upstream CSV header.
+- Each recording is a 12-channel BDF in `sub-*/emg/`: DELTAnt, DELTMed, DELTPost, PECT, LATI, TRILong, TRILat, TRIMed, BICLong, BICShort, BRA, BRD (anterior, median and posterior deltoid, pectoralis major, latissimus dorsi, long/lateral/median triceps, long and short biceps, brachialis, brachioradialis), in the order of the upstream CSV header.
 
 ## Signal facts
 - Sampling rate 2000 Hz, stated upstream for `emgRaw.csv` and the MVC files and confirmed from the TIME column of every converted file (0.5 ms step).
